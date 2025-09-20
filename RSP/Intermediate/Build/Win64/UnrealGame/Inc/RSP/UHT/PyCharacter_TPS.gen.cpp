@@ -1,0 +1,94 @@
+// Copyright Epic Games, Inc. All Rights Reserved.
+/*===========================================================================
+	Generated code exported from UnrealHeaderTool.
+	DO NOT modify this manually! Edit the corresponding .h files instead!
+===========================================================================*/
+
+#include "UObject/GeneratedCppIncludes.h"
+#include "RSP/Pawns/PyCharacter_TPS.h"
+PRAGMA_DISABLE_DEPRECATION_WARNINGS
+void EmptyLinkFunctionForGeneratedCodePyCharacter_TPS() {}
+
+// Begin Cross Module References
+RSP_API UClass* Z_Construct_UClass_APyCharacter();
+RSP_API UClass* Z_Construct_UClass_APyCharacter_TPS();
+RSP_API UClass* Z_Construct_UClass_APyCharacter_TPS_NoRegister();
+UPackage* Z_Construct_UPackage__Script_RSP();
+// End Cross Module References
+
+// Begin Class APyCharacter_TPS
+void APyCharacter_TPS::StaticRegisterNativesAPyCharacter_TPS()
+{
+}
+IMPLEMENT_CLASS_NO_AUTO_REGISTRATION(APyCharacter_TPS);
+UClass* Z_Construct_UClass_APyCharacter_TPS_NoRegister()
+{
+	return APyCharacter_TPS::StaticClass();
+}
+struct Z_Construct_UClass_APyCharacter_TPS_Statics
+{
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Class_MetaDataParams[] = {
+#if !UE_BUILD_SHIPPING
+		{ "Comment", "/**\n * \n */" },
+#endif
+		{ "HideCategories", "Navigation" },
+		{ "IncludePath", "Pawns/PyCharacter_TPS.h" },
+		{ "ModuleRelativePath", "Pawns/PyCharacter_TPS.h" },
+	};
+#endif // WITH_METADATA
+	static UObject* (*const DependentSingletons[])();
+	static constexpr FCppClassTypeInfoStatic StaticCppClassTypeInfo = {
+		TCppClassTypeTraits<APyCharacter_TPS>::IsAbstract,
+	};
+	static const UECodeGen_Private::FClassParams ClassParams;
+};
+UObject* (*const Z_Construct_UClass_APyCharacter_TPS_Statics::DependentSingletons[])() = {
+	(UObject* (*)())Z_Construct_UClass_APyCharacter,
+	(UObject* (*)())Z_Construct_UPackage__Script_RSP,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UClass_APyCharacter_TPS_Statics::DependentSingletons) < 16);
+const UECodeGen_Private::FClassParams Z_Construct_UClass_APyCharacter_TPS_Statics::ClassParams = {
+	&APyCharacter_TPS::StaticClass,
+	"Game",
+	&StaticCppClassTypeInfo,
+	DependentSingletons,
+	nullptr,
+	nullptr,
+	nullptr,
+	UE_ARRAY_COUNT(DependentSingletons),
+	0,
+	0,
+	0,
+	0x009000A4u,
+	METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UClass_APyCharacter_TPS_Statics::Class_MetaDataParams), Z_Construct_UClass_APyCharacter_TPS_Statics::Class_MetaDataParams)
+};
+UClass* Z_Construct_UClass_APyCharacter_TPS()
+{
+	if (!Z_Registration_Info_UClass_APyCharacter_TPS.OuterSingleton)
+	{
+		UECodeGen_Private::ConstructUClass(Z_Registration_Info_UClass_APyCharacter_TPS.OuterSingleton, Z_Construct_UClass_APyCharacter_TPS_Statics::ClassParams);
+	}
+	return Z_Registration_Info_UClass_APyCharacter_TPS.OuterSingleton;
+}
+template<> RSP_API UClass* StaticClass<APyCharacter_TPS>()
+{
+	return APyCharacter_TPS::StaticClass();
+}
+DEFINE_VTABLE_PTR_HELPER_CTOR(APyCharacter_TPS);
+APyCharacter_TPS::~APyCharacter_TPS() {}
+// End Class APyCharacter_TPS
+
+// Begin Registration
+struct Z_CompiledInDeferFile_FID_KDT3D_JSM_RSP_Source_RSP_Pawns_PyCharacter_TPS_h_Statics
+{
+	static constexpr FClassRegisterCompiledInInfo ClassInfo[] = {
+		{ Z_Construct_UClass_APyCharacter_TPS, APyCharacter_TPS::StaticClass, TEXT("APyCharacter_TPS"), &Z_Registration_Info_UClass_APyCharacter_TPS, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(APyCharacter_TPS), 3556670222U) },
+	};
+};
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_KDT3D_JSM_RSP_Source_RSP_Pawns_PyCharacter_TPS_h_2846377665(TEXT("/Script/RSP"),
+	Z_CompiledInDeferFile_FID_KDT3D_JSM_RSP_Source_RSP_Pawns_PyCharacter_TPS_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_KDT3D_JSM_RSP_Source_RSP_Pawns_PyCharacter_TPS_h_Statics::ClassInfo),
+	nullptr, 0,
+	nullptr, 0);
+// End Registration
+PRAGMA_ENABLE_DEPRECATION_WARNINGS

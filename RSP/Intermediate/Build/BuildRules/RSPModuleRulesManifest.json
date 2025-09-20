@@ -1,0 +1,8 @@
+{
+	"SourceFiles": [
+		"D:\\Unreal_Projects\\RSP\\Source\\RSP\\RSP.Build.cs",
+		"D:\\Unreal_Projects\\RSP\\Source\\RSP.Target.cs",
+		"D:\\Unreal_Projects\\RSP\\Source\\RSPEditor.Target.cs"
+	],
+	"EngineVersion": "5.4.4"
+}

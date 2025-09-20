@@ -1,0 +1,532 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Invalid|x64">
+      <Configuration>Invalid</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Win64_arm64_Debug|x64">
+      <Configuration>Win64_arm64_Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Win64_arm64ec_Debug|x64">
+      <Configuration>Win64_arm64ec_Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug_Editor|x64">
+      <Configuration>Debug_Editor</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Win64_arm64_Debug_Editor|x64">
+      <Configuration>Win64_arm64_Debug_Editor</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Win64_arm64ec_Debug_Editor|x64">
+      <Configuration>Win64_arm64ec_Debug_Editor</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="DebugGame|x64">
+      <Configuration>DebugGame</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Win64_arm64_DebugGame|x64">
+      <Configuration>Win64_arm64_DebugGame</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Win64_arm64ec_DebugGame|x64">
+      <Configuration>Win64_arm64ec_DebugGame</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="DebugGame_Editor|x64">
+      <Configuration>DebugGame_Editor</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Win64_arm64_DebugGame_Editor|x64">
+      <Configuration>Win64_arm64_DebugGame_Editor</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Win64_arm64ec_DebugGame_Editor|x64">
+      <Configuration>Win64_arm64ec_DebugGame_Editor</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Development|x64">
+      <Configuration>Development</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Win64_arm64_Development|x64">
+      <Configuration>Win64_arm64_Development</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Win64_arm64ec_Development|x64">
+      <Configuration>Win64_arm64ec_Development</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Development_Editor|x64">
+      <Configuration>Development_Editor</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Win64_arm64_Development_Editor|x64">
+      <Configuration>Win64_arm64_Development_Editor</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Win64_arm64ec_Development_Editor|x64">
+      <Configuration>Win64_arm64ec_Development_Editor</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Test|x64">
+      <Configuration>Test</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Win64_arm64_Test|x64">
+      <Configuration>Win64_arm64_Test</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Win64_arm64ec_Test|x64">
+      <Configuration>Win64_arm64ec_Test</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Shipping|x64">
+      <Configuration>Shipping</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Win64_arm64_Shipping|x64">
+      <Configuration>Win64_arm64_Shipping</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Win64_arm64ec_Shipping|x64">
+      <Configuration>Win64_arm64ec_Shipping</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{392B48C2-8A94-3E38-8BDC-F33BBC474C33}</ProjectGuid>
+    <RootNamespace>RSP</RootNamespace>
+  </PropertyGroup>
+  <Import Project="UECommon.props" />
+  <ImportGroup Label="ExtensionSettings" />
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <NMakePreprocessorDefinitions>$(NMakePreprocessorDefinitions)</NMakePreprocessorDefinitions>
+    <IncludePath>$(IncludePath);D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\ActorPickerMode\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\ActorPickerMode\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AdvancedPreviewScene\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AdvancedPreviewScene\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AnalyticsET\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AnalyticsET\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Analytics\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Analytics\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AnimationBlueprintEditor\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AnimationBlueprintEditor\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AnimationCore\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AnimationCore\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AnimationDataController\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AnimationDataController\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AnimationEditMode\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AnimationEditMode\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AnimationEditor\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AnimationEditor\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AnimationWidgets\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AnimationWidgets\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\ApplicationCore\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\ApplicationCore\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AssetDefinition\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AssetDefinition\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AssetRegistry\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AssetRegistry\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AssetTagsEditor\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AssetTagsEditor\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AssetTools\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AssetTools\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AudioEditor\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AudioEditor\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AudioExtensions\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AudioExtensions\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AudioLinkCore\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AudioLinkCore\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AudioLinkEngine\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AudioLinkEngine\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AudioMixerCore\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AudioMixerCore\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AudioMixerXAudio2\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AudioMixerXAudio2\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AudioMixer\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AudioMixer\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AudioPlatformConfiguration\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AudioPlatformConfiguration\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AutomationController\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AutomationController\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AutomationTest\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AutomationTest\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\BlueprintGraph\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\BlueprintGraph\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\ChaosCore\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\ChaosCore\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\ChaosSolverEngine\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\ChaosSolverEngine\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\ChaosVDRuntime\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\ChaosVDRuntime\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Chaos\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Chaos\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\ClassViewer\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\ClassViewer\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\ClothSysRuntimeIntrfc\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\ClothSysRuntimeIntrfc\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\CollectionManager\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\CollectionManager\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\CommonMenuExtensions\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\CommonMenuExtensions\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Constraints\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Constraints\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\ContentBrowserData\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\ContentBrowserData\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\ContentBrowser\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\ContentBrowser\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\CookOnTheFly\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\CookOnTheFly\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\CoreOnline\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\CoreOnline\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\CoreUObject\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\CoreUObject\VerseVMBytecode;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\CoreUObject\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Core\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Core\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\DataflowCore\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\DataflowCore\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\DataflowEngine\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\DataflowEngine\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\DesktopPlatform\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\DesktopPlatform\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\DetailCustomizations\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\DetailCustomizations\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\DeveloperSettings\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\DeveloperSettings\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\DeveloperToolSettings\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\DeveloperToolSettings\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\DirectoryWatcher\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\DirectoryWatcher\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Documentation\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Documentation\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\EditorConfig\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\EditorConfig\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\EditorFramework\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\EditorFramework\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\EditorSubsystem\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\EditorSubsystem\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\EngineMessages\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\EngineMessages\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\EngineSettings\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\EngineSettings\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Engine\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Engine\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\FieldNotification\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\FieldNotification\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\FieldSystemEngine\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\FieldSystemEngine\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\FunctionalTesting\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\FunctionalTesting\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\GameplayTags\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\GameplayTags\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\GameplayTasks\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\GameplayTasks\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\GeometryCollectionEngine\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\GeometryCollectionEngine\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\GeometryCore\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\GeometryCore\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\GraphEditor\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\GraphEditor\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\HeadMountedDisplay\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\HeadMountedDisplay\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Horde\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Horde\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\HTTP\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\HTTP\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\ImageCore\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\ImageCore\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\ImageWrapper\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\ImageWrapper\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\InputCore\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\InputCore\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\InteractiveToolsFramework\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\InteractiveToolsFramework\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\InterchangeCore\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\InterchangeCore\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\InterchangeEngine\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\InterchangeEngine\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\IoStoreOnDemand\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\IoStoreOnDemand\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\IrisCore\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\IrisCore\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\JsonUtilities\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\JsonUtilities\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Json\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Json\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\KismetCompiler\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\KismetCompiler\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Kismet\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Kismet\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Landscape\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Landscape\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\LevelEditor\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\LevelEditor\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Localization\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Localization\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\MainFrame\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\MainFrame\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\MaterialUtilities\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\MaterialUtilities\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Merge\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Merge\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\MeshBuilder\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\MeshBuilder\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\MeshDescription\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\MeshDescription\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\MeshMergeUtilities\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\MeshMergeUtilities\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\MeshReductionInterface\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\MeshReductionInterface\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\MeshUtilitiesCommon\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\MeshUtilitiesCommon\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\MeshUtilities\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\MeshUtilities\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\MessagingCommon\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\MessagingCommon\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Messaging\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Messaging\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\MoviePlayer\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\MoviePlayer\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\MovieSceneCapture\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\MovieSceneCapture\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\MovieSceneTracks\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\MovieSceneTracks\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\MovieScene\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\MovieScene\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\MSQS\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\MSQS\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\NavigationSystem\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\NavigationSystem\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\NetCommon\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\NetCommon\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\NetCore\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\NetCore\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\NetworkFileSystem\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\NetworkFileSystem\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Networking\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Networking\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\NetworkReplayStreaming\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\NetworkReplayStreaming\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\PacketHandler\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\PacketHandler\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\PakFile\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\PakFile\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Persona\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Persona\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\PhysicsCore\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\PhysicsCore\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\PhysicsUtilities\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\PhysicsUtilities\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Projects\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Projects\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\PropertyEditor\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\PropertyEditor\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\PropertyPath\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\PropertyPath\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\RawMesh\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\RawMesh\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\ReliableHComp\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\ReliableHComp\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\RenderCore\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\RenderCore\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Renderer\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Renderer\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\RHI\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\RHI\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\RSA\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\RSA\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\SandboxFile\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\SandboxFile\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\SceneDepthPickerMode\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\SceneDepthPickerMode\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Settings\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Settings\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\SignalProcessing\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\SignalProcessing\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\SkeletalMeshDescription\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\SkeletalMeshDescription\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\SkeletonEditor\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\SkeletonEditor\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\SlateCore\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\SlateCore\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Slate\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Slate\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Sockets\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Sockets\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\SourceControl\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\SourceControl\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\StaticMeshDescription\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\StaticMeshDescription\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\StatusBar\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\StatusBar\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\StructViewer\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\StructViewer\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\SubobjectDataInterface\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\SubobjectDataInterface\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\SubobjectEditor\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\SubobjectEditor\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\SynthBenchmark\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\SynthBenchmark\VNI;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\TargetPlatform\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\TargetPlatform\VNI;$(DefaultSystemIncludePaths);</IncludePath>
+    <NMakeForcedIncludes>$(NMakeForcedIncludes);D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\x64\UnrealEditorGPF\Development\UnrealEd\SharedPCH.UnrealEd.Project.ValApi.Cpp20.h;$(SolutionDir)Intermediate\Build\Win64\x64\UnrealEditorGPF\Development\RSP\Definitions.RSP.h</NMakeForcedIncludes>
+    <NMakeAssemblySearchPath>$(NMakeAssemblySearchPath)</NMakeAssemblySearchPath>
+    <AdditionalOptions>/std:c++20  /DSAL_NO_ATTRIBUTE_DECLARATIONS=1 /permissive- /Zc:strictStrings- /Zc:__cplusplus /Yu"D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\x64\UnrealEditorGPF\Development\UnrealEd\SharedPCH.UnrealEd.Project.ValApi.Cpp20.h"</AdditionalOptions>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <NMakeBuildCommandLine>$(BuildBatchScript) RSP Win64 Debug -Project="$(SolutionDir)RSP.uproject" -WaitMutex -FromMsBuild -architecture=x64</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>$(RebuildBatchScript) RSP Win64 Debug -Project="$(SolutionDir)RSP.uproject" -WaitMutex -FromMsBuild -architecture=x64</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>$(CleanBatchScript) RSP Win64 Debug -Project="$(SolutionDir)RSP.uproject" -WaitMutex -FromMsBuild -architecture=x64</NMakeCleanCommandLine>
+    <NMakeOutput>..\..\Binaries\Win64\RSP-Win64-Debug.exe</NMakeOutput>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <NMakeCompile>
+      <NMakeCompileFileCommandLine>$(BuildBatchScript) RSP Win64 Debug -Project="$(SolutionDir)RSP.uproject" -WaitMutex -FromMsBuild -architecture=x64 -WorkingDir=$(MSBuildProjectDirectory) -Files=$(SelectedFiles)</NMakeCompileFileCommandLine>
+    </NMakeCompile>
+  </ItemDefinitionGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Win64_arm64_Debug|x64'">
+    <NMakeBuildCommandLine>$(BuildBatchScript) RSP Win64 Debug -Project="$(SolutionDir)RSP.uproject" -WaitMutex -FromMsBuild -architecture=arm64</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>$(RebuildBatchScript) RSP Win64 Debug -Project="$(SolutionDir)RSP.uproject" -WaitMutex -FromMsBuild -architecture=arm64</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>$(CleanBatchScript) RSP Win64 Debug -Project="$(SolutionDir)RSP.uproject" -WaitMutex -FromMsBuild -architecture=arm64</NMakeCleanCommandLine>
+    <NMakeOutput>..\..\Binaries\Win64\RSP-Win64-Debugarm64.exe</NMakeOutput>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Win64_arm64_Debug|x64'">
+    <NMakeCompile>
+      <NMakeCompileFileCommandLine>$(BuildBatchScript) RSP Win64 Debug -Project="$(SolutionDir)RSP.uproject" -WaitMutex -FromMsBuild -architecture=arm64 -WorkingDir=$(MSBuildProjectDirectory) -Files=$(SelectedFiles)</NMakeCompileFileCommandLine>
+    </NMakeCompile>
+  </ItemDefinitionGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Win64_arm64ec_Debug|x64'">
+    <NMakeBuildCommandLine>$(BuildBatchScript) RSP Win64 Debug -Project="$(SolutionDir)RSP.uproject" -WaitMutex -FromMsBuild -architecture=arm64ec</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>$(RebuildBatchScript) RSP Win64 Debug -Project="$(SolutionDir)RSP.uproject" -WaitMutex -FromMsBuild -architecture=arm64ec</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>$(CleanBatchScript) RSP Win64 Debug -Project="$(SolutionDir)RSP.uproject" -WaitMutex -FromMsBuild -architecture=arm64ec</NMakeCleanCommandLine>
+    <NMakeOutput>..\..\Binaries\Win64\RSP-Win64-Debugarm64ec.exe</NMakeOutput>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Win64_arm64ec_Debug|x64'">
+    <NMakeCompile>
+      <NMakeCompileFileCommandLine>$(BuildBatchScript) RSP Win64 Debug -Project="$(SolutionDir)RSP.uproject" -WaitMutex -FromMsBuild -architecture=arm64ec -WorkingDir=$(MSBuildProjectDirectory) -Files=$(SelectedFiles)</NMakeCompileFileCommandLine>
+    </NMakeCompile>
+  </ItemDefinitionGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug_Editor|x64'">
+    <NMakeBuildCommandLine>$(BuildBatchScript) -Target="RSPEditor Win64 Debug -Project=\"$(SolutionDir)RSP.uproject\"" -Target="ShaderCompileWorker Win64 Development -Quiet" -WaitMutex -FromMsBuild -architecture=x64</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>$(RebuildBatchScript) -Target="RSPEditor Win64 Debug -Project=\"$(SolutionDir)RSP.uproject\"" -Target="ShaderCompileWorker Win64 Development -Quiet" -WaitMutex -FromMsBuild -architecture=x64</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>$(CleanBatchScript) -Target="RSPEditor Win64 Debug -Project=\"$(SolutionDir)RSP.uproject\"" -Target="ShaderCompileWorker Win64 Development -Quiet" -WaitMutex -FromMsBuild -architecture=x64</NMakeCleanCommandLine>
+    <NMakeOutput>D:\UnrealEngine-release\Engine\Binaries\Win64\UnrealEditor-Win64-Debug.exe</NMakeOutput>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug_Editor|x64'">
+    <NMakeCompile>
+      <NMakeCompileFileCommandLine>$(BuildBatchScript) -Target="RSPEditor Win64 Debug -Project=\"$(SolutionDir)RSP.uproject\"" -Target="ShaderCompileWorker Win64 Development -Quiet" -WaitMutex -FromMsBuild -architecture=x64 -WorkingDir=$(MSBuildProjectDirectory) -Files=$(SelectedFiles)</NMakeCompileFileCommandLine>
+    </NMakeCompile>
+  </ItemDefinitionGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Win64_arm64_Debug_Editor|x64'">
+    <NMakeBuildCommandLine>$(BuildBatchScript) -Target="RSPEditor Win64 Debug -Project=\"$(SolutionDir)RSP.uproject\"" -Target="ShaderCompileWorker Win64 Development -Quiet" -WaitMutex -FromMsBuild -architecture=arm64</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>$(RebuildBatchScript) -Target="RSPEditor Win64 Debug -Project=\"$(SolutionDir)RSP.uproject\"" -Target="ShaderCompileWorker Win64 Development -Quiet" -WaitMutex -FromMsBuild -architecture=arm64</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>$(CleanBatchScript) -Target="RSPEditor Win64 Debug -Project=\"$(SolutionDir)RSP.uproject\"" -Target="ShaderCompileWorker Win64 Development -Quiet" -WaitMutex -FromMsBuild -architecture=arm64</NMakeCleanCommandLine>
+    <NMakeOutput>D:\UnrealEngine-release\Engine\Binaries\Win64\UnrealEditor-Win64-Debugarm64.exe</NMakeOutput>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Win64_arm64_Debug_Editor|x64'">
+    <NMakeCompile>
+      <NMakeCompileFileCommandLine>$(BuildBatchScript) -Target="RSPEditor Win64 Debug -Project=\"$(SolutionDir)RSP.uproject\"" -Target="ShaderCompileWorker Win64 Development -Quiet" -WaitMutex -FromMsBuild -architecture=arm64 -WorkingDir=$(MSBuildProjectDirectory) -Files=$(SelectedFiles)</NMakeCompileFileCommandLine>
+    </NMakeCompile>
+  </ItemDefinitionGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Win64_arm64ec_Debug_Editor|x64'">
+    <NMakeBuildCommandLine>$(BuildBatchScript) -Target="RSPEditor Win64 Debug -Project=\"$(SolutionDir)RSP.uproject\"" -Target="ShaderCompileWorker Win64 Development -Quiet" -WaitMutex -FromMsBuild -architecture=arm64ec</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>$(RebuildBatchScript) -Target="RSPEditor Win64 Debug -Project=\"$(SolutionDir)RSP.uproject\"" -Target="ShaderCompileWorker Win64 Development -Quiet" -WaitMutex -FromMsBuild -architecture=arm64ec</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>$(CleanBatchScript) -Target="RSPEditor Win64 Debug -Project=\"$(SolutionDir)RSP.uproject\"" -Target="ShaderCompileWorker Win64 Development -Quiet" -WaitMutex -FromMsBuild -architecture=arm64ec</NMakeCleanCommandLine>
+    <NMakeOutput>D:\UnrealEngine-release\Engine\Binaries\Win64\UnrealEditor-Win64-Debugarm64ec.exe</NMakeOutput>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Win64_arm64ec_Debug_Editor|x64'">
+    <NMakeCompile>
+      <NMakeCompileFileCommandLine>$(BuildBatchScript) -Target="RSPEditor Win64 Debug -Project=\"$(SolutionDir)RSP.uproject\"" -Target="ShaderCompileWorker Win64 Development -Quiet" -WaitMutex -FromMsBuild -architecture=arm64ec -WorkingDir=$(MSBuildProjectDirectory) -Files=$(SelectedFiles)</NMakeCompileFileCommandLine>
+    </NMakeCompile>
+  </ItemDefinitionGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='DebugGame|x64'">
+    <NMakeBuildCommandLine>$(BuildBatchScript) RSP Win64 DebugGame -Project="$(SolutionDir)RSP.uproject" -WaitMutex -FromMsBuild -architecture=x64</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>$(RebuildBatchScript) RSP Win64 DebugGame -Project="$(SolutionDir)RSP.uproject" -WaitMutex -FromMsBuild -architecture=x64</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>$(CleanBatchScript) RSP Win64 DebugGame -Project="$(SolutionDir)RSP.uproject" -WaitMutex -FromMsBuild -architecture=x64</NMakeCleanCommandLine>
+    <NMakeOutput>..\..\Binaries\Win64\RSP-Win64-DebugGame.exe</NMakeOutput>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='DebugGame|x64'">
+    <NMakeCompile>
+      <NMakeCompileFileCommandLine>$(BuildBatchScript) RSP Win64 DebugGame -Project="$(SolutionDir)RSP.uproject" -WaitMutex -FromMsBuild -architecture=x64 -WorkingDir=$(MSBuildProjectDirectory) -Files=$(SelectedFiles)</NMakeCompileFileCommandLine>
+    </NMakeCompile>
+  </ItemDefinitionGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Win64_arm64_DebugGame|x64'">
+    <NMakeBuildCommandLine>$(BuildBatchScript) RSP Win64 DebugGame -Project="$(SolutionDir)RSP.uproject" -WaitMutex -FromMsBuild -architecture=arm64</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>$(RebuildBatchScript) RSP Win64 DebugGame -Project="$(SolutionDir)RSP.uproject" -WaitMutex -FromMsBuild -architecture=arm64</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>$(CleanBatchScript) RSP Win64 DebugGame -Project="$(SolutionDir)RSP.uproject" -WaitMutex -FromMsBuild -architecture=arm64</NMakeCleanCommandLine>
+    <NMakeOutput>..\..\Binaries\Win64\RSP-Win64-DebugGamearm64.exe</NMakeOutput>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Win64_arm64_DebugGame|x64'">
+    <NMakeCompile>
+      <NMakeCompileFileCommandLine>$(BuildBatchScript) RSP Win64 DebugGame -Project="$(SolutionDir)RSP.uproject" -WaitMutex -FromMsBuild -architecture=arm64 -WorkingDir=$(MSBuildProjectDirectory) -Files=$(SelectedFiles)</NMakeCompileFileCommandLine>
+    </NMakeCompile>
+  </ItemDefinitionGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Win64_arm64ec_DebugGame|x64'">
+    <NMakeBuildCommandLine>$(BuildBatchScript) RSP Win64 DebugGame -Project="$(SolutionDir)RSP.uproject" -WaitMutex -FromMsBuild -architecture=arm64ec</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>$(RebuildBatchScript) RSP Win64 DebugGame -Project="$(SolutionDir)RSP.uproject" -WaitMutex -FromMsBuild -architecture=arm64ec</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>$(CleanBatchScript) RSP Win64 DebugGame -Project="$(SolutionDir)RSP.uproject" -WaitMutex -FromMsBuild -architecture=arm64ec</NMakeCleanCommandLine>
+    <NMakeOutput>..\..\Binaries\Win64\RSP-Win64-DebugGamearm64ec.exe</NMakeOutput>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Win64_arm64ec_DebugGame|x64'">
+    <NMakeCompile>
+      <NMakeCompileFileCommandLine>$(BuildBatchScript) RSP Win64 DebugGame -Project="$(SolutionDir)RSP.uproject" -WaitMutex -FromMsBuild -architecture=arm64ec -WorkingDir=$(MSBuildProjectDirectory) -Files=$(SelectedFiles)</NMakeCompileFileCommandLine>
+    </NMakeCompile>
+  </ItemDefinitionGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='DebugGame_Editor|x64'">
+    <NMakeBuildCommandLine>$(BuildBatchScript) -Target="RSPEditor Win64 DebugGame -Project=\"$(SolutionDir)RSP.uproject\"" -Target="ShaderCompileWorker Win64 Development -Quiet" -WaitMutex -FromMsBuild -architecture=x64</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>$(RebuildBatchScript) -Target="RSPEditor Win64 DebugGame -Project=\"$(SolutionDir)RSP.uproject\"" -Target="ShaderCompileWorker Win64 Development -Quiet" -WaitMutex -FromMsBuild -architecture=x64</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>$(CleanBatchScript) -Target="RSPEditor Win64 DebugGame -Project=\"$(SolutionDir)RSP.uproject\"" -Target="ShaderCompileWorker Win64 Development -Quiet" -WaitMutex -FromMsBuild -architecture=x64</NMakeCleanCommandLine>
+    <NMakeOutput>D:\UnrealEngine-release\Engine\Binaries\Win64\UnrealEditor-Win64-DebugGame.exe</NMakeOutput>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='DebugGame_Editor|x64'">
+    <NMakeCompile>
+      <NMakeCompileFileCommandLine>$(BuildBatchScript) -Target="RSPEditor Win64 DebugGame -Project=\"$(SolutionDir)RSP.uproject\"" -Target="ShaderCompileWorker Win64 Development -Quiet" -WaitMutex -FromMsBuild -architecture=x64 -WorkingDir=$(MSBuildProjectDirectory) -Files=$(SelectedFiles)</NMakeCompileFileCommandLine>
+    </NMakeCompile>
+  </ItemDefinitionGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Win64_arm64_DebugGame_Editor|x64'">
+    <NMakeBuildCommandLine>$(BuildBatchScript) -Target="RSPEditor Win64 DebugGame -Project=\"$(SolutionDir)RSP.uproject\"" -Target="ShaderCompileWorker Win64 Development -Quiet" -WaitMutex -FromMsBuild -architecture=arm64</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>$(RebuildBatchScript) -Target="RSPEditor Win64 DebugGame -Project=\"$(SolutionDir)RSP.uproject\"" -Target="ShaderCompileWorker Win64 Development -Quiet" -WaitMutex -FromMsBuild -architecture=arm64</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>$(CleanBatchScript) -Target="RSPEditor Win64 DebugGame -Project=\"$(SolutionDir)RSP.uproject\"" -Target="ShaderCompileWorker Win64 Development -Quiet" -WaitMutex -FromMsBuild -architecture=arm64</NMakeCleanCommandLine>
+    <NMakeOutput>D:\UnrealEngine-release\Engine\Binaries\Win64\UnrealEditor-Win64-DebugGamearm64.exe</NMakeOutput>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Win64_arm64_DebugGame_Editor|x64'">
+    <NMakeCompile>
+      <NMakeCompileFileCommandLine>$(BuildBatchScript) -Target="RSPEditor Win64 DebugGame -Project=\"$(SolutionDir)RSP.uproject\"" -Target="ShaderCompileWorker Win64 Development -Quiet" -WaitMutex -FromMsBuild -architecture=arm64 -WorkingDir=$(MSBuildProjectDirectory) -Files=$(SelectedFiles)</NMakeCompileFileCommandLine>
+    </NMakeCompile>
+  </ItemDefinitionGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Win64_arm64ec_DebugGame_Editor|x64'">
+    <NMakeBuildCommandLine>$(BuildBatchScript) -Target="RSPEditor Win64 DebugGame -Project=\"$(SolutionDir)RSP.uproject\"" -Target="ShaderCompileWorker Win64 Development -Quiet" -WaitMutex -FromMsBuild -architecture=arm64ec</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>$(RebuildBatchScript) -Target="RSPEditor Win64 DebugGame -Project=\"$(SolutionDir)RSP.uproject\"" -Target="ShaderCompileWorker Win64 Development -Quiet" -WaitMutex -FromMsBuild -architecture=arm64ec</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>$(CleanBatchScript) -Target="RSPEditor Win64 DebugGame -Project=\"$(SolutionDir)RSP.uproject\"" -Target="ShaderCompileWorker Win64 Development -Quiet" -WaitMutex -FromMsBuild -architecture=arm64ec</NMakeCleanCommandLine>
+    <NMakeOutput>D:\UnrealEngine-release\Engine\Binaries\Win64\UnrealEditor-Win64-DebugGamearm64ec.exe</NMakeOutput>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Win64_arm64ec_DebugGame_Editor|x64'">
+    <NMakeCompile>
+      <NMakeCompileFileCommandLine>$(BuildBatchScript) -Target="RSPEditor Win64 DebugGame -Project=\"$(SolutionDir)RSP.uproject\"" -Target="ShaderCompileWorker Win64 Development -Quiet" -WaitMutex -FromMsBuild -architecture=arm64ec -WorkingDir=$(MSBuildProjectDirectory) -Files=$(SelectedFiles)</NMakeCompileFileCommandLine>
+    </NMakeCompile>
+  </ItemDefinitionGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Development|x64'">
+    <NMakeBuildCommandLine>$(BuildBatchScript) RSP Win64 Development -Project="$(SolutionDir)RSP.uproject" -WaitMutex -FromMsBuild -architecture=x64</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>$(RebuildBatchScript) RSP Win64 Development -Project="$(SolutionDir)RSP.uproject" -WaitMutex -FromMsBuild -architecture=x64</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>$(CleanBatchScript) RSP Win64 Development -Project="$(SolutionDir)RSP.uproject" -WaitMutex -FromMsBuild -architecture=x64</NMakeCleanCommandLine>
+    <NMakeOutput>..\..\Binaries\Win64\RSP.exe</NMakeOutput>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Development|x64'">
+    <NMakeCompile>
+      <NMakeCompileFileCommandLine>$(BuildBatchScript) RSP Win64 Development -Project="$(SolutionDir)RSP.uproject" -WaitMutex -FromMsBuild -architecture=x64 -WorkingDir=$(MSBuildProjectDirectory) -Files=$(SelectedFiles)</NMakeCompileFileCommandLine>
+    </NMakeCompile>
+  </ItemDefinitionGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Win64_arm64_Development|x64'">
+    <NMakeBuildCommandLine>$(BuildBatchScript) RSP Win64 Development -Project="$(SolutionDir)RSP.uproject" -WaitMutex -FromMsBuild -architecture=arm64</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>$(RebuildBatchScript) RSP Win64 Development -Project="$(SolutionDir)RSP.uproject" -WaitMutex -FromMsBuild -architecture=arm64</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>$(CleanBatchScript) RSP Win64 Development -Project="$(SolutionDir)RSP.uproject" -WaitMutex -FromMsBuild -architecture=arm64</NMakeCleanCommandLine>
+    <NMakeOutput>..\..\Binaries\Win64\RSParm64.exe</NMakeOutput>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Win64_arm64_Development|x64'">
+    <NMakeCompile>
+      <NMakeCompileFileCommandLine>$(BuildBatchScript) RSP Win64 Development -Project="$(SolutionDir)RSP.uproject" -WaitMutex -FromMsBuild -architecture=arm64 -WorkingDir=$(MSBuildProjectDirectory) -Files=$(SelectedFiles)</NMakeCompileFileCommandLine>
+    </NMakeCompile>
+  </ItemDefinitionGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Win64_arm64ec_Development|x64'">
+    <NMakeBuildCommandLine>$(BuildBatchScript) RSP Win64 Development -Project="$(SolutionDir)RSP.uproject" -WaitMutex -FromMsBuild -architecture=arm64ec</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>$(RebuildBatchScript) RSP Win64 Development -Project="$(SolutionDir)RSP.uproject" -WaitMutex -FromMsBuild -architecture=arm64ec</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>$(CleanBatchScript) RSP Win64 Development -Project="$(SolutionDir)RSP.uproject" -WaitMutex -FromMsBuild -architecture=arm64ec</NMakeCleanCommandLine>
+    <NMakeOutput>..\..\Binaries\Win64\RSParm64ec.exe</NMakeOutput>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Win64_arm64ec_Development|x64'">
+    <NMakeCompile>
+      <NMakeCompileFileCommandLine>$(BuildBatchScript) RSP Win64 Development -Project="$(SolutionDir)RSP.uproject" -WaitMutex -FromMsBuild -architecture=arm64ec -WorkingDir=$(MSBuildProjectDirectory) -Files=$(SelectedFiles)</NMakeCompileFileCommandLine>
+    </NMakeCompile>
+  </ItemDefinitionGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Development_Editor|x64'">
+    <NMakeBuildCommandLine>$(BuildBatchScript) -Target="RSPEditor Win64 Development -Project=\"$(SolutionDir)RSP.uproject\"" -Target="ShaderCompileWorker Win64 Development -Quiet" -WaitMutex -FromMsBuild -architecture=x64</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>$(RebuildBatchScript) -Target="RSPEditor Win64 Development -Project=\"$(SolutionDir)RSP.uproject\"" -Target="ShaderCompileWorker Win64 Development -Quiet" -WaitMutex -FromMsBuild -architecture=x64</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>$(CleanBatchScript) -Target="RSPEditor Win64 Development -Project=\"$(SolutionDir)RSP.uproject\"" -Target="ShaderCompileWorker Win64 Development -Quiet" -WaitMutex -FromMsBuild -architecture=x64</NMakeCleanCommandLine>
+    <NMakeOutput>D:\UnrealEngine-release\Engine\Binaries\Win64\UnrealEditor.exe</NMakeOutput>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Development_Editor|x64'">
+    <NMakeCompile>
+      <NMakeCompileFileCommandLine>$(BuildBatchScript) -Target="RSPEditor Win64 Development -Project=\"$(SolutionDir)RSP.uproject\"" -Target="ShaderCompileWorker Win64 Development -Quiet" -WaitMutex -FromMsBuild -architecture=x64 -WorkingDir=$(MSBuildProjectDirectory) -Files=$(SelectedFiles)</NMakeCompileFileCommandLine>
+    </NMakeCompile>
+  </ItemDefinitionGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Win64_arm64_Development_Editor|x64'">
+    <NMakeBuildCommandLine>$(BuildBatchScript) -Target="RSPEditor Win64 Development -Project=\"$(SolutionDir)RSP.uproject\"" -Target="ShaderCompileWorker Win64 Development -Quiet" -WaitMutex -FromMsBuild -architecture=arm64</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>$(RebuildBatchScript) -Target="RSPEditor Win64 Development -Project=\"$(SolutionDir)RSP.uproject\"" -Target="ShaderCompileWorker Win64 Development -Quiet" -WaitMutex -FromMsBuild -architecture=arm64</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>$(CleanBatchScript) -Target="RSPEditor Win64 Development -Project=\"$(SolutionDir)RSP.uproject\"" -Target="ShaderCompileWorker Win64 Development -Quiet" -WaitMutex -FromMsBuild -architecture=arm64</NMakeCleanCommandLine>
+    <NMakeOutput>D:\UnrealEngine-release\Engine\Binaries\Win64\UnrealEditorarm64.exe</NMakeOutput>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Win64_arm64_Development_Editor|x64'">
+    <NMakeCompile>
+      <NMakeCompileFileCommandLine>$(BuildBatchScript) -Target="RSPEditor Win64 Development -Project=\"$(SolutionDir)RSP.uproject\"" -Target="ShaderCompileWorker Win64 Development -Quiet" -WaitMutex -FromMsBuild -architecture=arm64 -WorkingDir=$(MSBuildProjectDirectory) -Files=$(SelectedFiles)</NMakeCompileFileCommandLine>
+    </NMakeCompile>
+  </ItemDefinitionGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Win64_arm64ec_Development_Editor|x64'">
+    <NMakeBuildCommandLine>$(BuildBatchScript) -Target="RSPEditor Win64 Development -Project=\"$(SolutionDir)RSP.uproject\"" -Target="ShaderCompileWorker Win64 Development -Quiet" -WaitMutex -FromMsBuild -architecture=arm64ec</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>$(RebuildBatchScript) -Target="RSPEditor Win64 Development -Project=\"$(SolutionDir)RSP.uproject\"" -Target="ShaderCompileWorker Win64 Development -Quiet" -WaitMutex -FromMsBuild -architecture=arm64ec</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>$(CleanBatchScript) -Target="RSPEditor Win64 Development -Project=\"$(SolutionDir)RSP.uproject\"" -Target="ShaderCompileWorker Win64 Development -Quiet" -WaitMutex -FromMsBuild -architecture=arm64ec</NMakeCleanCommandLine>
+    <NMakeOutput>D:\UnrealEngine-release\Engine\Binaries\Win64\UnrealEditorarm64ec.exe</NMakeOutput>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Win64_arm64ec_Development_Editor|x64'">
+    <NMakeCompile>
+      <NMakeCompileFileCommandLine>$(BuildBatchScript) -Target="RSPEditor Win64 Development -Project=\"$(SolutionDir)RSP.uproject\"" -Target="ShaderCompileWorker Win64 Development -Quiet" -WaitMutex -FromMsBuild -architecture=arm64ec -WorkingDir=$(MSBuildProjectDirectory) -Files=$(SelectedFiles)</NMakeCompileFileCommandLine>
+    </NMakeCompile>
+  </ItemDefinitionGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Test|x64'">
+    <NMakeBuildCommandLine>$(BuildBatchScript) RSP Win64 Test -Project="$(SolutionDir)RSP.uproject" -WaitMutex -FromMsBuild -architecture=x64</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>$(RebuildBatchScript) RSP Win64 Test -Project="$(SolutionDir)RSP.uproject" -WaitMutex -FromMsBuild -architecture=x64</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>$(CleanBatchScript) RSP Win64 Test -Project="$(SolutionDir)RSP.uproject" -WaitMutex -FromMsBuild -architecture=x64</NMakeCleanCommandLine>
+    <NMakeOutput>..\..\Binaries\Win64\RSP-Win64-Test.exe</NMakeOutput>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Test|x64'">
+    <NMakeCompile>
+      <NMakeCompileFileCommandLine>$(BuildBatchScript) RSP Win64 Test -Project="$(SolutionDir)RSP.uproject" -WaitMutex -FromMsBuild -architecture=x64 -WorkingDir=$(MSBuildProjectDirectory) -Files=$(SelectedFiles)</NMakeCompileFileCommandLine>
+    </NMakeCompile>
+  </ItemDefinitionGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Win64_arm64_Test|x64'">
+    <NMakeBuildCommandLine>$(BuildBatchScript) RSP Win64 Test -Project="$(SolutionDir)RSP.uproject" -WaitMutex -FromMsBuild -architecture=arm64</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>$(RebuildBatchScript) RSP Win64 Test -Project="$(SolutionDir)RSP.uproject" -WaitMutex -FromMsBuild -architecture=arm64</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>$(CleanBatchScript) RSP Win64 Test -Project="$(SolutionDir)RSP.uproject" -WaitMutex -FromMsBuild -architecture=arm64</NMakeCleanCommandLine>
+    <NMakeOutput>..\..\Binaries\Win64\RSP-Win64-Testarm64.exe</NMakeOutput>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Win64_arm64_Test|x64'">
+    <NMakeCompile>
+      <NMakeCompileFileCommandLine>$(BuildBatchScript) RSP Win64 Test -Project="$(SolutionDir)RSP.uproject" -WaitMutex -FromMsBuild -architecture=arm64 -WorkingDir=$(MSBuildProjectDirectory) -Files=$(SelectedFiles)</NMakeCompileFileCommandLine>
+    </NMakeCompile>
+  </ItemDefinitionGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Win64_arm64ec_Test|x64'">
+    <NMakeBuildCommandLine>$(BuildBatchScript) RSP Win64 Test -Project="$(SolutionDir)RSP.uproject" -WaitMutex -FromMsBuild -architecture=arm64ec</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>$(RebuildBatchScript) RSP Win64 Test -Project="$(SolutionDir)RSP.uproject" -WaitMutex -FromMsBuild -architecture=arm64ec</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>$(CleanBatchScript) RSP Win64 Test -Project="$(SolutionDir)RSP.uproject" -WaitMutex -FromMsBuild -architecture=arm64ec</NMakeCleanCommandLine>
+    <NMakeOutput>..\..\Binaries\Win64\RSP-Win64-Testarm64ec.exe</NMakeOutput>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Win64_arm64ec_Test|x64'">
+    <NMakeCompile>
+      <NMakeCompileFileCommandLine>$(BuildBatchScript) RSP Win64 Test -Project="$(SolutionDir)RSP.uproject" -WaitMutex -FromMsBuild -architecture=arm64ec -WorkingDir=$(MSBuildProjectDirectory) -Files=$(SelectedFiles)</NMakeCompileFileCommandLine>
+    </NMakeCompile>
+  </ItemDefinitionGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">
+    <NMakeBuildCommandLine>$(BuildBatchScript) RSP Win64 Shipping -Project="$(SolutionDir)RSP.uproject" -WaitMutex -FromMsBuild -architecture=x64</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>$(RebuildBatchScript) RSP Win64 Shipping -Project="$(SolutionDir)RSP.uproject" -WaitMutex -FromMsBuild -architecture=x64</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>$(CleanBatchScript) RSP Win64 Shipping -Project="$(SolutionDir)RSP.uproject" -WaitMutex -FromMsBuild -architecture=x64</NMakeCleanCommandLine>
+    <NMakeOutput>..\..\Binaries\Win64\RSP-Win64-Shipping.exe</NMakeOutput>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">
+    <NMakeCompile>
+      <NMakeCompileFileCommandLine>$(BuildBatchScript) RSP Win64 Shipping -Project="$(SolutionDir)RSP.uproject" -WaitMutex -FromMsBuild -architecture=x64 -WorkingDir=$(MSBuildProjectDirectory) -Files=$(SelectedFiles)</NMakeCompileFileCommandLine>
+    </NMakeCompile>
+  </ItemDefinitionGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Win64_arm64_Shipping|x64'">
+    <NMakeBuildCommandLine>$(BuildBatchScript) RSP Win64 Shipping -Project="$(SolutionDir)RSP.uproject" -WaitMutex -FromMsBuild -architecture=arm64</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>$(RebuildBatchScript) RSP Win64 Shipping -Project="$(SolutionDir)RSP.uproject" -WaitMutex -FromMsBuild -architecture=arm64</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>$(CleanBatchScript) RSP Win64 Shipping -Project="$(SolutionDir)RSP.uproject" -WaitMutex -FromMsBuild -architecture=arm64</NMakeCleanCommandLine>
+    <NMakeOutput>..\..\Binaries\Win64\RSP-Win64-Shippingarm64.exe</NMakeOutput>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Win64_arm64_Shipping|x64'">
+    <NMakeCompile>
+      <NMakeCompileFileCommandLine>$(BuildBatchScript) RSP Win64 Shipping -Project="$(SolutionDir)RSP.uproject" -WaitMutex -FromMsBuild -architecture=arm64 -WorkingDir=$(MSBuildProjectDirectory) -Files=$(SelectedFiles)</NMakeCompileFileCommandLine>
+    </NMakeCompile>
+  </ItemDefinitionGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Win64_arm64ec_Shipping|x64'">
+    <NMakeBuildCommandLine>$(BuildBatchScript) RSP Win64 Shipping -Project="$(SolutionDir)RSP.uproject" -WaitMutex -FromMsBuild -architecture=arm64ec</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>$(RebuildBatchScript) RSP Win64 Shipping -Project="$(SolutionDir)RSP.uproject" -WaitMutex -FromMsBuild -architecture=arm64ec</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>$(CleanBatchScript) RSP Win64 Shipping -Project="$(SolutionDir)RSP.uproject" -WaitMutex -FromMsBuild -architecture=arm64ec</NMakeCleanCommandLine>
+    <NMakeOutput>..\..\Binaries\Win64\RSP-Win64-Shippingarm64ec.exe</NMakeOutput>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Win64_arm64ec_Shipping|x64'">
+    <NMakeCompile>
+      <NMakeCompileFileCommandLine>$(BuildBatchScript) RSP Win64 Shipping -Project="$(SolutionDir)RSP.uproject" -WaitMutex -FromMsBuild -architecture=arm64ec -WorkingDir=$(MSBuildProjectDirectory) -Files=$(SelectedFiles)</NMakeCompileFileCommandLine>
+    </NMakeCompile>
+  </ItemDefinitionGroup>
+  <PropertyGroup>
+    <ClCompile_AdditionalIncludeDirectories>$(NMakeIncludeSearchPath);D:\UnrealEngine-release\Engine\Source;D:\UnrealEngine-release\Engine\Source\Runtime\Engine\Classes;D:\UnrealEngine-release\Engine\Source\Runtime\Engine\Public;D:\UnrealEngine-release\Engine\Source\Runtime\Engine\Internal;D:\UnrealEngine-release\Engine\Source\Runtime\Core\Public;D:\UnrealEngine-release\Engine\Source\Runtime\Core\Internal;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\TraceLog\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\TraceLog\VNI;D:\UnrealEngine-release\Engine\Source\Runtime\TraceLog\Public;D:\UnrealEngine-release\Engine\Source\Runtime\CoreOnline\Public;D:\UnrealEngine-release\Engine\Source\Runtime\CoreUObject\Public;D:\UnrealEngine-release\Engine\Source\Runtime\CoreUObject\Internal;D:\UnrealEngine-release\Engine\Source\Runtime\FieldNotification\Public;D:\UnrealEngine-release\Engine\Source\Runtime\Net\Core\Classes;D:\UnrealEngine-release\Engine\Source\Runtime\Net\Core\Public;D:\UnrealEngine-release\Engine\Source\Runtime\Net\Common\Public;D:\UnrealEngine-release\Engine\Source\Runtime\ImageCore\Public;D:\UnrealEngine-release\Engine\Source\Runtime\Json\Public;D:\UnrealEngine-release\Engine\Source\Runtime\JsonUtilities\Public;D:\UnrealEngine-release\Engine\Source\Runtime\SlateCore\Public;D:\UnrealEngine-release\Engine\Source\Runtime\DeveloperSettings\Public;D:\UnrealEngine-release\Engine\Source\Runtime\InputCore\Classes;D:\UnrealEngine-release\Engine\Source\Runtime\InputCore\Public;D:\UnrealEngine-release\Engine\Source\Runtime\ApplicationCore\Public;D:\UnrealEngine-release\Engine\Source\Runtime\RHI\Public;D:\UnrealEngine-release\Engine\Source\Runtime\Slate\Public;D:\UnrealEngine-release\Engine\Source\Runtime\ImageWrapper\Public;D:\UnrealEngine-release\Engine\Source\Runtime\Messaging\Public;D:\UnrealEngine-release\Engine\Source\Runtime\MessagingCommon\Public;D:\UnrealEngine-release\Engine\Source\Runtime\RenderCore\Public;D:\UnrealEngine-release\Engine\Source\Runtime\RenderCore\Internal;D:\UnrealEngine-release\Engine\Source\Runtime\Analytics\AnalyticsET\Public;D:\UnrealEngine-release\Engine\Source\Runtime\Analytics\Analytics\Public;D:\UnrealEngine-release\Engine\Source\Runtime\Sockets\Public;D:\UnrealEngine-release\Engine\Source\Runtime\AssetRegistry\Public;D:\UnrealEngine-release\Engine\Source\Runtime\AssetRegistry\Internal;D:\UnrealEngine-release\Engine\Source\Runtime\EngineMessages\Public;D:\UnrealEngine-release\Engine\Source\Runtime\EngineSettings\Classes;D:\UnrealEngine-release\Engine\Source\Runtime\EngineSettings\Public;D:\UnrealEngine-release\Engine\Source\Runtime\SynthBenchmark\Public;D:\UnrealEngine-release\Engine\Source\Runtime\GameplayTags\Classes;D:\UnrealEngine-release\Engine\Source\Runtime\GameplayTags\Public;D:\UnrealEngine-release\Engine\Source\Runtime\PacketHandlers\PacketHandler\Classes;D:\UnrealEngine-release\Engine\Source\Runtime\PacketHandlers\PacketHandler\Public;D:\UnrealEngine-release\Engine\Source\Runtime\PacketHandlers\ReliabilityHandlerComponent\Public;D:\UnrealEngine-release\Engine\Source\Runtime\AudioPlatformConfiguration\Public;D:\UnrealEngine-release\Engine\Source\Runtime\MeshDescription\Public;D:\UnrealEngine-release\Engine\Source\Runtime\StaticMeshDescription\Public;D:\UnrealEngine-release\Engine\Source\Runtime\SkeletalMeshDescription\Public;D:\UnrealEngine-release\Engine\Source\Runtime\AnimationCore\Public;D:\UnrealEngine-release\Engine\Source\Runtime\PakFile\Public;D:\UnrealEngine-release\Engine\Source\Runtime\PakFile\Internal;D:\UnrealEngine-release\Engine\Source\Runtime\RSA\Public;D:\UnrealEngine-release\Engine\Source\Runtime\NetworkReplayStreaming\NetworkReplayStreaming\Public;D:\UnrealEngine-release\Engine\Source\Runtime\PhysicsCore\Public;D:\UnrealEngine-release\Engine\Source\Runtime\Experimental\ChaosCore\Public;D:\UnrealEngine-release\Engine\Source\Runtime\Experimental\Chaos\Public;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Voronoi\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Voronoi\VNI;D:\UnrealEngine-release\Engine\Source\Runtime\Experimental\Voronoi\Public;D:\UnrealEngine-release\Engine\Source\Runtime\GeometryCore\Public;D:\UnrealEngine-release\Engine\Source\Runtime\Experimental\ChaosVisualDebugger\Public;D:\UnrealEngine-release\Engine\Source\Runtime\SignalProcessing\Public;D:\UnrealEngine-release\Engine\Source\Runtime\AudioExtensions\Public;D:\UnrealEngine-release\Engine\Source\Runtime\AudioMixerCore\Public;D:\UnrealEngine-release\Engine\Source\Runtime\AudioMixer\Classes;D:\UnrealEngine-release\Engine\Source\Runtime\AudioMixer\Public;D:\UnrealEngine-release\Engine\Source\Developer\TargetPlatform\Public;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\TextureFormat\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\TextureFormat\VNI;D:\UnrealEngine-release\Engine\Source\Developer\TextureFormat\Public;D:\UnrealEngine-release\Engine\Source\Developer\DesktopPlatform\Public;D:\UnrealEngine-release\Engine\Source\Developer\DesktopPlatform\Internal;D:\UnrealEngine-release\Engine\Source\Runtime\AudioLink\AudioLinkEngine\Public;D:\UnrealEngine-release\Engine\Source\Runtime\AudioLink\AudioLinkCore\Public;D:\UnrealEngine-release\Engine\Source\Runtime\CookOnTheFly\Internal;D:\UnrealEngine-release\Engine\Source\Runtime\Networking\Public;D:\UnrealEngine-release\Engine\Source\Runtime\Experimental\IoStoreOnDemand\Public;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\TextureBuildUtilities\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\TextureBuildUtilities\VNI;D:\UnrealEngine-release\Engine\Source\Developer\TextureBuildUtilities\Public;D:\UnrealEngine-release\Engine\Source\Developer\Horde\Public;D:\UnrealEngine-release\Engine\Source\Runtime\ClothingSystemRuntimeInterface\Public;D:\UnrealEngine-release\Engine\Source\Runtime\Experimental\Iris\Core\Public;D:\UnrealEngine-release\Engine\Source\Runtime\MovieSceneCapture\Public;D:\UnrealEngine-release\Engine\Source\Runtime\Renderer\Public;D:\UnrealEngine-release\Engine\Source\Runtime\Renderer\Internal;D:\UnrealEngine-release\Engine\Shaders\Public;D:\UnrealEngine-release\Engine\Shaders\Shared;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\TypedElementFramework\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\TypedElementFramework\VNI;D:\UnrealEngine-release\Engine\Source\Runtime\TypedElementFramework\Public;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\TypedElementRuntime\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\TypedElementRuntime\VNI;D:\UnrealEngine-release\Engine\Source\Runtime\TypedElementRuntime\Public;D:\UnrealEngine-release\Engine\Source\Developer\AnimationDataController\Public;D:\UnrealEngine-release\Engine\Source\Editor\AnimationBlueprintEditor\Public;D:\UnrealEngine-release\Engine\Source\Editor\Kismet\Classes;D:\UnrealEngine-release\Engine\Source\Editor\Kismet\Public;D:\UnrealEngine-release\Engine\Source\Editor\Kismet\Internal;D:\UnrealEngine-release\Engine\Source\Editor\Persona\Public;D:\UnrealEngine-release\Engine\Source\Editor\SkeletonEditor\Public;D:\UnrealEngine-release\Engine\Source\Developer\AnimationWidgets\Public;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\ToolWidgets\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\ToolWidgets\VNI;D:\UnrealEngine-release\Engine\Source\Developer\ToolWidgets\Public;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\ToolMenus\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\ToolMenus\VNI;D:\UnrealEngine-release\Engine\Source\Developer\ToolMenus\Public;D:\UnrealEngine-release\Engine\Source\Editor\AnimationEditor\Public;D:\UnrealEngine-release\Engine\Source\Editor\AdvancedPreviewScene\Public;D:\UnrealEngine-release\Engine\Source\Editor\PropertyEditor\Public;D:\UnrealEngine-release\Engine\Source\Editor\PropertyEditor\Internal;D:\UnrealEngine-release\Engine\Source\Editor\EditorConfig\Public;D:\UnrealEngine-release\Engine\Source\Editor\EditorFramework\Public;D:\UnrealEngine-release\Engine\Source\Editor\EditorSubsystem\Public;D:\UnrealEngine-release\Engine\Source\Runtime\InteractiveToolsFramework\Public;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\UnrealEd\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\UnrealEd\VNI;D:\UnrealEngine-release\Engine\Source\Programs\UnrealLightmass\Public;D:\UnrealEngine-release\Engine\Source\Editor\UnrealEd\Classes;D:\UnrealEngine-release\Engine\Source\Editor\UnrealEd\Public;D:\UnrealEngine-release\Engine\Source\Editor\UnrealEd\Internal;D:\UnrealEngine-release\Engine\Source\Editor\AssetTagsEditor\Public;D:\UnrealEngine-release\Engine\Source\Developer\CollectionManager\Public;D:\UnrealEngine-release\Engine\Source\Editor\ContentBrowser\Public;D:\UnrealEngine-release\Engine\Source\Developer\AssetTools\Public;D:\UnrealEngine-release\Engine\Source\Editor\AssetDefinition\Public;D:\UnrealEngine-release\Engine\Source\Developer\Merge\Public;D:\UnrealEngine-release\Engine\Source\Editor\ContentBrowserData\Public;D:\UnrealEngine-release\Engine\Source\Runtime\Projects\Public;D:\UnrealEngine-release\Engine\Source\Runtime\Projects\Internal;D:\UnrealEngine-release\Engine\Source\Developer\MeshUtilities\Public;D:\UnrealEngine-release\Engine\Source\Developer\MeshMergeUtilities\Public;D:\UnrealEngine-release\Engine\Source\Developer\MeshReductionInterface\Public;D:\UnrealEngine-release\Engine\Source\Runtime\RawMesh\Public;D:\UnrealEngine-release\Engine\Source\Developer\MaterialUtilities\Public;D:\UnrealEngine-release\Engine\Source\Editor\KismetCompiler\Public;D:\UnrealEngine-release\Engine\Source\Runtime\GameplayTasks\Classes;D:\UnrealEngine-release\Engine\Source\Runtime\GameplayTasks\Public;D:\UnrealEngine-release\Engine\Source\Editor\ClassViewer\Public;D:\UnrealEngine-release\Engine\Source\Developer\DirectoryWatcher\Public;D:\UnrealEngine-release\Engine\Source\Editor\Documentation\Public;D:\UnrealEngine-release\Engine\Source\Editor\MainFrame\Public;D:\UnrealEngine-release\Engine\Source\Runtime\SandboxFile\Public;D:\UnrealEngine-release\Engine\Source\Developer\SourceControl\Public;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\UncontrolledChangelists\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\UncontrolledChangelists\VNI;D:\UnrealEngine-release\Engine\Source\Developer\UncontrolledChangelists\Public;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\UnrealEdMessages\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\UnrealEdMessages\VNI;D:\UnrealEngine-release\Engine\Source\Editor\UnrealEdMessages\Classes;D:\UnrealEngine-release\Engine\Source\Editor\UnrealEdMessages\Public;D:\UnrealEngine-release\Engine\Source\Editor\BlueprintGraph\Classes;D:\UnrealEngine-release\Engine\Source\Editor\BlueprintGraph\Public;D:\UnrealEngine-release\Engine\Source\Runtime\Online\HTTP\Public;D:\UnrealEngine-release\Engine\Source\Runtime\Online\HTTP\Internal;D:\UnrealEngine-release\Engine\Source\Developer\FunctionalTesting\Classes;D:\UnrealEngine-release\Engine\Source\Developer\FunctionalTesting\Public;D:\UnrealEngine-release\Engine\Source\Developer\AutomationController\Public;D:\UnrealEngine-release\Engine\Source\Runtime\AutomationTest\Public;D:\UnrealEngine-release\Engine\Source\Developer\Localization\Public;D:\UnrealEngine-release\Engine\Source\Editor\AudioEditor\Classes;D:\UnrealEngine-release\Engine\Source\Editor\AudioEditor\Public;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\UELibSampleRate\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\UELibSampleRate\VNI;D:\UnrealEngine-release\Engine\Source\ThirdParty\libSampleRate\Public;D:\UnrealEngine-release\Engine\Source\Editor\LevelEditor\Public;D:\UnrealEngine-release\Engine\Source\Editor\CommonMenuExtensions\Public;D:\UnrealEngine-release\Engine\Source\Developer\Settings\Public;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\VREditor\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\VREditor\VNI;D:\UnrealEngine-release\Engine\Source\Editor\VREditor\Public;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\ViewportInteraction\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\ViewportInteraction\VNI;D:\UnrealEngine-release\Engine\Source\Editor\ViewportInteraction\Public;D:\UnrealEngine-release\Engine\Source\Runtime\HeadMountedDisplay\Public;D:\UnrealEngine-release\Engine\Source\Runtime\Landscape\Classes;D:\UnrealEngine-release\Engine\Source\Runtime\Landscape\Public;D:\UnrealEngine-release\Engine\Source\Editor\DetailCustomizations\Public;D:\UnrealEngine-release\Engine\Source\Editor\GraphEditor\Public;D:\UnrealEngine-release\Engine\Source\Editor\StructViewer\Public;D:\UnrealEngine-release\Engine\Source\Runtime\NetworkFileSystem\Public;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\UMG\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\UMG\VNI;D:\UnrealEngine-release\Engine\Source\Runtime\UMG\Public;D:\UnrealEngine-release\Engine\Source\Runtime\MovieScene\Public;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\TimeManagement\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\TimeManagement\VNI;D:\UnrealEngine-release\Engine\Source\Runtime\TimeManagement\Public;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\UniversalObjectLocator\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\UniversalObjectLocator\VNI;D:\UnrealEngine-release\Engine\Source\Runtime\UniversalObjectLocator\Public;D:\UnrealEngine-release\Engine\Source\Runtime\MovieSceneTracks\Public;D:\UnrealEngine-release\Engine\Source\Runtime\Experimental\Animation\Constraints\Public;D:\UnrealEngine-release\Engine\Source\Runtime\PropertyPath\Public;D:\UnrealEngine-release\Engine\Source\Runtime\NavigationSystem\Public;D:\UnrealEngine-release\Engine\Source\Runtime\Experimental\GeometryCollectionEngine\Public;D:\UnrealEngine-release\Engine\Source\Runtime\Experimental\FieldSystem\Source\FieldSystemEngine\Public;D:\UnrealEngine-release\Engine\Source\Runtime\Experimental\ChaosSolverEngine\Public;D:\UnrealEngine-release\Engine\Source\Runtime\Experimental\Dataflow\Core\Public;D:\UnrealEngine-release\Engine\Source\Runtime\Experimental\Dataflow\Engine\Public;D:\UnrealEngine-release\Engine\Source\Developer\MeshBuilder\Public;D:\UnrealEngine-release\Engine\Source\Runtime\MeshUtilitiesCommon\Public;D:\UnrealEngine-release\Engine\Source\Runtime\MaterialShaderQualitySettings\Classes;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\ToolMenusEditor\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\ToolMenusEditor\VNI;D:\UnrealEngine-release\Engine\Source\Editor\ToolMenusEditor\Public;D:\UnrealEngine-release\Engine\Source\Editor\StatusBar\Public;D:\UnrealEngine-release\Engine\Source\Runtime\Interchange\Core\Public;D:\UnrealEngine-release\Engine\Source\Runtime\Interchange\Engine\Public;D:\UnrealEngine-release\Engine\Source\Developer\DeveloperToolSettings\Classes;D:\UnrealEngine-release\Engine\Source\Developer\DeveloperToolSettings\Public;D:\UnrealEngine-release\Engine\Source\Editor\SubobjectDataInterface\Public;D:\UnrealEngine-release\Engine\Source\Editor\SubobjectEditor\Public;D:\UnrealEngine-release\Engine\Source\Developer\PhysicsUtilities\Public;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\WidgetRegistration\UHT;D:\UnrealEngine-release\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\WidgetRegistration\VNI;D:\UnrealEngine-release\Engine\Source\Developer\WidgetRegistration\Public;D:\UnrealEngine-release\Engine\Source\Editor\ActorPickerMode\Public;D:\UnrealEngine-release\Engine\Source\Editor\SceneDepthPickerMode\Public;D:\UnrealEngine-release\Engine\Source\Editor\AnimationEditMode\Public;..\Build\Win64\UnrealEditor\Inc\RSP\UHT;..\Build\Win64\UnrealEditor\Inc\RSP\VNI;..\..\Source\RSP;..\..\Source;D:\UnrealEngine-release\Engine\Plugins\EnhancedInput\Intermediate\Build\Win64\UnrealEditor\Inc\EnhancedInput\UHT;D:\UnrealEngine-release\Engine\Plugins\EnhancedInput\Intermediate\Build\Win64\UnrealEditor\Inc\EnhancedInput\VNI;D:\UnrealEngine-release\Engine\Plugins\EnhancedInput\Source;D:\UnrealEngine-release\Engine\Plugins\EnhancedInput\Source\EnhancedInput\Public;D:\UnrealEngine-release\Engine\Plugins\Experimental\PythonScriptPlugin\Intermediate\Build\Win64\UnrealEditor\Inc\PythonScriptPlugin\UHT;D:\UnrealEngine-release\Engine\Plugins\Experimental\PythonScriptPlugin\Intermediate\Build\Win64\UnrealEditor\Inc\PythonScriptPlugin\VNI;D:\UnrealEngine-release\Engine\Plugins\Experimental\PythonScriptPlugin\Source;D:\UnrealEngine-release\Engine\Plugins\Experimental\PythonScriptPlugin\Source\PythonScriptPlugin\Public;D:\UnrealEngine-release\Engine\Source\Runtime\MoviePlayer\Public;D:\UnrealEngine-release\Engine\Source\ThirdParty\LibTiff\Source\Win64;D:\UnrealEngine-release\Engine\Source\ThirdParty\LibTiff\Source</ClCompile_AdditionalIncludeDirectories>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Include="..\..\RSP.uproject"/>
+    <None Include="..\..\Source\RSP.Target.cs"/>
+    <None Include="..\..\Source\RSPEditor.Target.cs"/>
+    <None Include="..\..\.vsconfig"/>
+    <None Include="..\..\Config\DefaultEditor.ini"/>
+    <None Include="..\..\Config\DefaultEngine.ini"/>
+    <None Include="..\..\Config\DefaultGame.ini"/>
+    <None Include="..\..\Config\DefaultInput.ini"/>
+    <None Include="..\..\Source\RSP\RSP.Build.cs"/>
+    <ClCompile Include="..\..\Source\RSP\RSP.cpp">
+      <AdditionalIncludeDirectories>$(ClCompile_AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\RSP\RSP.h"/>
+    <ClCompile Include="..\..\Source\RSP\Action\Item\ItemAction.cpp">
+      <AdditionalIncludeDirectories>$(ClCompile_AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\RSP\Action\Item\ItemAction.h"/>
+    <ClCompile Include="..\..\Source\RSP\Actors\Coin.cpp">
+      <AdditionalIncludeDirectories>$(ClCompile_AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\RSP\Actors\Coin.h"/>
+    <ClCompile Include="..\..\Source\RSP\Actors\Effect\Effect.cpp">
+      <AdditionalIncludeDirectories>$(ClCompile_AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\RSP\Actors\Effect\Effect.h"/>
+    <ClCompile Include="..\..\Source\RSP\Actors\GameMode\PyGameStateBase.cpp">
+      <AdditionalIncludeDirectories>$(ClCompile_AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\RSP\Actors\GameMode\PyGameStateBase.h"/>
+    <ClCompile Include="..\..\Source\RSP\Actors\GameMode\PyHUD.cpp">
+      <AdditionalIncludeDirectories>$(ClCompile_AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\RSP\Actors\GameMode\PyHUD.h"/>
+    <ClCompile Include="..\..\Source\RSP\Actors\GameMode\PyUserWidget.cpp">
+      <AdditionalIncludeDirectories>$(ClCompile_AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\RSP\Actors\GameMode\PyUserWidget.h"/>
+    <ClCompile Include="..\..\Source\RSP\Actors\Item\DroppedItem.cpp">
+      <AdditionalIncludeDirectories>$(ClCompile_AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\RSP\Actors\Item\DroppedItem.h"/>
+    <ClCompile Include="..\..\Source\RSP\Actors\Projectile\Projectile.cpp">
+      <AdditionalIncludeDirectories>$(ClCompile_AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\RSP\Actors\Projectile\Projectile.h"/>
+    <ClCompile Include="..\..\Source\RSP\Actors\Python\PyActor.cpp">
+      <AdditionalIncludeDirectories>$(ClCompile_AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\RSP\Actors\Python\PyActor.h"/>
+    <ClCompile Include="..\..\Source\RSP\Actors\Python\DA\PyActorDA.cpp">
+      <AdditionalIncludeDirectories>$(ClCompile_AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\RSP\Actors\Python\DA\PyActorDA.h"/>
+    <ClCompile Include="..\..\Source\RSP\Actors\Trigger\BaseTriggerBox.cpp">
+      <AdditionalIncludeDirectories>$(ClCompile_AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\RSP\Actors\Trigger\BaseTriggerBox.h"/>
+    <ClCompile Include="..\..\Source\RSP\Actors\Weapon\Gun.cpp">
+      <AdditionalIncludeDirectories>$(ClCompile_AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\RSP\Actors\Weapon\Gun.h"/>
+    <ClCompile Include="..\..\Source\RSP\Actors\Weapon\WeaponBase.cpp">
+      <AdditionalIncludeDirectories>$(ClCompile_AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\RSP\Actors\Weapon\WeaponBase.h"/>
+    <ClCompile Include="..\..\Source\RSP\Animation\PyCharacterAnimInstance.cpp">
+      <AdditionalIncludeDirectories>$(ClCompile_AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\RSP\Animation\PyCharacterAnimInstance.h"/>
+    <ClCompile Include="..\..\Source\RSP\Animation\Notify\AnimNotify_effect.cpp">
+      <AdditionalIncludeDirectories>$(ClCompile_AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\RSP\Animation\Notify\AnimNotify_effect.h"/>
+    <ClCompile Include="..\..\Source\RSP\Animation\Notify\AnimNotify_SpawnProjectile.cpp">
+      <AdditionalIncludeDirectories>$(ClCompile_AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\RSP\Animation\Notify\AnimNotify_SpawnProjectile.h"/>
+    <ClCompile Include="..\..\Source\RSP\Components\WeaponChildActorComponent.cpp">
+      <AdditionalIncludeDirectories>$(ClCompile_AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\RSP\Components\WeaponChildActorComponent.h"/>
+    <ClCompile Include="..\..\Source\RSP\GameFramework\CharacterGameMode.cpp">
+      <AdditionalIncludeDirectories>$(ClCompile_AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\RSP\GameFramework\CharacterGameMode.h"/>
+    <ClCompile Include="..\..\Source\RSP\GameFramework\PyPlayerCameraManager.cpp">
+      <AdditionalIncludeDirectories>$(ClCompile_AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\RSP\GameFramework\PyPlayerCameraManager.h"/>
+    <ClCompile Include="..\..\Source\RSP\GameFramework\PyPlayerController.cpp">
+      <AdditionalIncludeDirectories>$(ClCompile_AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\RSP\GameFramework\PyPlayerController.h"/>
+    <ClCompile Include="..\..\Source\RSP\GameFramework\Component\SoftWheelSpringArmComponent.cpp">
+      <AdditionalIncludeDirectories>$(ClCompile_AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\RSP\GameFramework\Component\SoftWheelSpringArmComponent.h"/>
+    <ClCompile Include="..\..\Source\RSP\Pawns\PyCharacter.cpp">
+      <AdditionalIncludeDirectories>$(ClCompile_AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\RSP\Pawns\PyCharacter.h"/>
+    <ClCompile Include="..\..\Source\RSP\Pawns\PyCharacterMovementComponent.cpp">
+      <AdditionalIncludeDirectories>$(ClCompile_AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\RSP\Pawns\PyCharacterMovementComponent.h"/>
+    <ClCompile Include="..\..\Source\RSP\Pawns\PyCharacter_TPS.cpp">
+      <AdditionalIncludeDirectories>$(ClCompile_AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\RSP\Pawns\PyCharacter_TPS.h"/>
+    <ClCompile Include="..\..\Source\RSP\Subsystem\ActorPoolSubsystem.cpp">
+      <AdditionalIncludeDirectories>$(ClCompile_AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\RSP\Subsystem\ActorPoolSubsystem.h"/>
+    <ClCompile Include="..\..\Source\RSP\Subsystem\ItemSubsystem.cpp">
+      <AdditionalIncludeDirectories>$(ClCompile_AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\RSP\Subsystem\ItemSubsystem.h"/>
+    <ClCompile Include="..\..\Source\RSP\Thread\PyRunnableClass.cpp">
+      <AdditionalIncludeDirectories>$(ClCompile_AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\RSP\Thread\PyRunnableClass.h"/>
+    <ClCompile Include="..\..\Source\RSP\TPS\PyPlayerController_TPS.cpp">
+      <AdditionalIncludeDirectories>$(ClCompile_AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\RSP\TPS\PyPlayerController_TPS.h"/>
+    <ClCompile Include="..\..\Source\RSP\TPS\TPSHUD.cpp">
+      <AdditionalIncludeDirectories>$(ClCompile_AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\RSP\TPS\TPSHUD.h"/>
+    <ClCompile Include="..\..\Source\RSP\TPS\TPSUserWidget.cpp">
+      <AdditionalIncludeDirectories>$(ClCompile_AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\RSP\TPS\TPSUserWidget.h"/>
+    <ClInclude Include="..\..\Source\RSP\Utils\ActorPool.h"/>
+    <ClInclude Include="..\..\Source\RSP\Utils\Utils.h"/>
+  </ItemGroup>
+  <ItemDefinitionGroup>
+  </ItemDefinitionGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <PropertyGroup>
+    <CleanDependsOn> $(CleanDependsOn); </CleanDependsOn>
+    <CppCleanDependsOn></CppCleanDependsOn>
+  </PropertyGroup>
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

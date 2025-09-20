@@ -1,0 +1,292 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <None Include="..\..\RSP.uproject" />
+    <Filter Include="Source">
+      <UniqueIdentifier>{F31BBDD1-B3E8-3BCC-9652-680E16935819}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\RSP.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\Source\RSPEditor.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\.vsconfig" />
+    <Filter Include="Config">
+      <UniqueIdentifier>{FA535FFB-25E1-3D20-B416-52F9BE21E06E}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Config\DefaultEditor.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEngine.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultGame.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultInput.ini">
+      <Filter>Config</Filter>
+    </None>
+    <Filter Include="Source\RSP">
+      <UniqueIdentifier>{B4783CAA-F572-3FFC-A10E-81AC066B8467}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\RSP\RSP.Build.cs">
+      <Filter>Source\RSP</Filter>
+    </None>
+    <ClCompile Include="..\..\Source\RSP\RSP.cpp">
+      <Filter>Source\RSP</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\RSP\RSP.h">
+      <Filter>Source\RSP</Filter>
+    </ClInclude>
+    <Filter Include="Source\RSP\Action">
+      <UniqueIdentifier>{358F3376-BCD5-3746-842D-6EEBE94566DD}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\RSP\Action\Item">
+      <UniqueIdentifier>{1B55AC40-8408-3C14-978A-22653EE9238A}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\RSP\Action\Item\ItemAction.cpp">
+      <Filter>Source\RSP\Action\Item</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\RSP\Action\Item\ItemAction.h">
+      <Filter>Source\RSP\Action\Item</Filter>
+    </ClInclude>
+    <Filter Include="Source\RSP\Actors">
+      <UniqueIdentifier>{FE22A860-FC96-3145-BE85-5548CEA8810B}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\RSP\Actors\Coin.cpp">
+      <Filter>Source\RSP\Actors</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\RSP\Actors\Coin.h">
+      <Filter>Source\RSP\Actors</Filter>
+    </ClInclude>
+    <Filter Include="Source\RSP\Actors\Effect">
+      <UniqueIdentifier>{25ED3334-5B43-3452-B8D5-AFCC2684DF5F}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\RSP\Actors\Effect\Effect.cpp">
+      <Filter>Source\RSP\Actors\Effect</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\RSP\Actors\Effect\Effect.h">
+      <Filter>Source\RSP\Actors\Effect</Filter>
+    </ClInclude>
+    <Filter Include="Source\RSP\Actors\GameMode">
+      <UniqueIdentifier>{B3A8B776-D6D2-3DDB-BCA1-6C7D7A894618}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\RSP\Actors\GameMode\PyGameStateBase.cpp">
+      <Filter>Source\RSP\Actors\GameMode</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\RSP\Actors\GameMode\PyGameStateBase.h">
+      <Filter>Source\RSP\Actors\GameMode</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\RSP\Actors\GameMode\PyHUD.cpp">
+      <Filter>Source\RSP\Actors\GameMode</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\RSP\Actors\GameMode\PyHUD.h">
+      <Filter>Source\RSP\Actors\GameMode</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\RSP\Actors\GameMode\PyUserWidget.cpp">
+      <Filter>Source\RSP\Actors\GameMode</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\RSP\Actors\GameMode\PyUserWidget.h">
+      <Filter>Source\RSP\Actors\GameMode</Filter>
+    </ClInclude>
+    <Filter Include="Source\RSP\Actors\Item">
+      <UniqueIdentifier>{6AF77386-B3E9-34A6-AA13-154D95F85164}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\RSP\Actors\Item\DroppedItem.cpp">
+      <Filter>Source\RSP\Actors\Item</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\RSP\Actors\Item\DroppedItem.h">
+      <Filter>Source\RSP\Actors\Item</Filter>
+    </ClInclude>
+    <Filter Include="Source\RSP\Actors\Projectile">
+      <UniqueIdentifier>{AE39F0DB-078B-3289-BC4F-BDC6410E4B55}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\RSP\Actors\Projectile\Projectile.cpp">
+      <Filter>Source\RSP\Actors\Projectile</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\RSP\Actors\Projectile\Projectile.h">
+      <Filter>Source\RSP\Actors\Projectile</Filter>
+    </ClInclude>
+    <Filter Include="Source\RSP\Actors\Python">
+      <UniqueIdentifier>{1B24E0DE-5350-364C-B305-E0BCECE7DBCE}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\RSP\Actors\Python\PyActor.cpp">
+      <Filter>Source\RSP\Actors\Python</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\RSP\Actors\Python\PyActor.h">
+      <Filter>Source\RSP\Actors\Python</Filter>
+    </ClInclude>
+    <Filter Include="Source\RSP\Actors\Python\DA">
+      <UniqueIdentifier>{13AE5973-855E-36C6-9432-329D039ED95D}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\RSP\Actors\Python\DA\PyActorDA.cpp">
+      <Filter>Source\RSP\Actors\Python\DA</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\RSP\Actors\Python\DA\PyActorDA.h">
+      <Filter>Source\RSP\Actors\Python\DA</Filter>
+    </ClInclude>
+    <Filter Include="Source\RSP\Actors\Trigger">
+      <UniqueIdentifier>{7C721D15-B5AA-311E-8771-E39E7616DF33}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\RSP\Actors\Trigger\BaseTriggerBox.cpp">
+      <Filter>Source\RSP\Actors\Trigger</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\RSP\Actors\Trigger\BaseTriggerBox.h">
+      <Filter>Source\RSP\Actors\Trigger</Filter>
+    </ClInclude>
+    <Filter Include="Source\RSP\Actors\Weapon">
+      <UniqueIdentifier>{A63C5798-F753-3FBD-BF98-E85E7D3B85C6}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\RSP\Actors\Weapon\Gun.cpp">
+      <Filter>Source\RSP\Actors\Weapon</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\RSP\Actors\Weapon\Gun.h">
+      <Filter>Source\RSP\Actors\Weapon</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\RSP\Actors\Weapon\WeaponBase.cpp">
+      <Filter>Source\RSP\Actors\Weapon</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\RSP\Actors\Weapon\WeaponBase.h">
+      <Filter>Source\RSP\Actors\Weapon</Filter>
+    </ClInclude>
+    <Filter Include="Source\RSP\Animation">
+      <UniqueIdentifier>{A2B505F4-251C-3334-82B8-45F80A7DA440}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\RSP\Animation\PyCharacterAnimInstance.cpp">
+      <Filter>Source\RSP\Animation</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\RSP\Animation\PyCharacterAnimInstance.h">
+      <Filter>Source\RSP\Animation</Filter>
+    </ClInclude>
+    <Filter Include="Source\RSP\Animation\Notify">
+      <UniqueIdentifier>{DDBEF9D1-23B1-3790-A7A5-D6904D8676CE}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\RSP\Animation\Notify\AnimNotify_effect.cpp">
+      <Filter>Source\RSP\Animation\Notify</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\RSP\Animation\Notify\AnimNotify_effect.h">
+      <Filter>Source\RSP\Animation\Notify</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\RSP\Animation\Notify\AnimNotify_SpawnProjectile.cpp">
+      <Filter>Source\RSP\Animation\Notify</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\RSP\Animation\Notify\AnimNotify_SpawnProjectile.h">
+      <Filter>Source\RSP\Animation\Notify</Filter>
+    </ClInclude>
+    <Filter Include="Source\RSP\Components">
+      <UniqueIdentifier>{2714249A-6C9A-36FB-8E25-47113DDCB61F}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\RSP\Components\WeaponChildActorComponent.cpp">
+      <Filter>Source\RSP\Components</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\RSP\Components\WeaponChildActorComponent.h">
+      <Filter>Source\RSP\Components</Filter>
+    </ClInclude>
+    <Filter Include="Source\RSP\GameFramework">
+      <UniqueIdentifier>{50D5C5D8-E0A1-3A36-9F0A-5B095CC3F9F5}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\RSP\GameFramework\CharacterGameMode.cpp">
+      <Filter>Source\RSP\GameFramework</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\RSP\GameFramework\CharacterGameMode.h">
+      <Filter>Source\RSP\GameFramework</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\RSP\GameFramework\PyPlayerCameraManager.cpp">
+      <Filter>Source\RSP\GameFramework</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\RSP\GameFramework\PyPlayerCameraManager.h">
+      <Filter>Source\RSP\GameFramework</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\RSP\GameFramework\PyPlayerController.cpp">
+      <Filter>Source\RSP\GameFramework</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\RSP\GameFramework\PyPlayerController.h">
+      <Filter>Source\RSP\GameFramework</Filter>
+    </ClInclude>
+    <Filter Include="Source\RSP\GameFramework\Component">
+      <UniqueIdentifier>{7FD46370-E027-3720-8AE5-1C41E2BECE27}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\RSP\GameFramework\Component\SoftWheelSpringArmComponent.cpp">
+      <Filter>Source\RSP\GameFramework\Component</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\RSP\GameFramework\Component\SoftWheelSpringArmComponent.h">
+      <Filter>Source\RSP\GameFramework\Component</Filter>
+    </ClInclude>
+    <Filter Include="Source\RSP\Pawns">
+      <UniqueIdentifier>{AB1FBE9E-D159-333E-9EBC-4D08C5A16CE8}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\RSP\Pawns\PyCharacter.cpp">
+      <Filter>Source\RSP\Pawns</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\RSP\Pawns\PyCharacter.h">
+      <Filter>Source\RSP\Pawns</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\RSP\Pawns\PyCharacterMovementComponent.cpp">
+      <Filter>Source\RSP\Pawns</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\RSP\Pawns\PyCharacterMovementComponent.h">
+      <Filter>Source\RSP\Pawns</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\RSP\Pawns\PyCharacter_TPS.cpp">
+      <Filter>Source\RSP\Pawns</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\RSP\Pawns\PyCharacter_TPS.h">
+      <Filter>Source\RSP\Pawns</Filter>
+    </ClInclude>
+    <Filter Include="Source\RSP\Subsystem">
+      <UniqueIdentifier>{A0C021AD-B16E-3C39-9D97-BDA824A55C27}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\RSP\Subsystem\ActorPoolSubsystem.cpp">
+      <Filter>Source\RSP\Subsystem</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\RSP\Subsystem\ActorPoolSubsystem.h">
+      <Filter>Source\RSP\Subsystem</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\RSP\Subsystem\ItemSubsystem.cpp">
+      <Filter>Source\RSP\Subsystem</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\RSP\Subsystem\ItemSubsystem.h">
+      <Filter>Source\RSP\Subsystem</Filter>
+    </ClInclude>
+    <Filter Include="Source\RSP\Thread">
+      <UniqueIdentifier>{9232E9D1-1522-3D45-802E-926D20E255BB}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\RSP\Thread\PyRunnableClass.cpp">
+      <Filter>Source\RSP\Thread</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\RSP\Thread\PyRunnableClass.h">
+      <Filter>Source\RSP\Thread</Filter>
+    </ClInclude>
+    <Filter Include="Source\RSP\TPS">
+      <UniqueIdentifier>{82227CC8-E161-3E00-807C-793B2073152C}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\RSP\TPS\PyPlayerController_TPS.cpp">
+      <Filter>Source\RSP\TPS</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\RSP\TPS\PyPlayerController_TPS.h">
+      <Filter>Source\RSP\TPS</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\RSP\TPS\TPSHUD.cpp">
+      <Filter>Source\RSP\TPS</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\RSP\TPS\TPSHUD.h">
+      <Filter>Source\RSP\TPS</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\RSP\TPS\TPSUserWidget.cpp">
+      <Filter>Source\RSP\TPS</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\RSP\TPS\TPSUserWidget.h">
+      <Filter>Source\RSP\TPS</Filter>
+    </ClInclude>
+    <Filter Include="Source\RSP\Utils">
+      <UniqueIdentifier>{143DD456-AA81-3B86-AD2F-EE97DFCAF3FE}</UniqueIdentifier>
+    </Filter>
+    <ClInclude Include="..\..\Source\RSP\Utils\ActorPool.h">
+      <Filter>Source\RSP\Utils</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\RSP\Utils\Utils.h">
+      <Filter>Source\RSP\Utils</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
