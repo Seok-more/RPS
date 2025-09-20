@@ -1,4 +1,4 @@
- Rock-Paper-Scissors Game
+# Rock-Paper-Scissors Game
 
 A real-time **Rock-Paper-Scissors** game powered by image processing and networked gameplay.
 
